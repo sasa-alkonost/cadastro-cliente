@@ -1,0 +1,28 @@
+*{
+    margin: auto;
+    padding: auto;
+}
+
+body
+{
+    background-color: #16161d;
+    color: #df0139;
+}
+
+#Cadastro
+{
+    margin: 40px;
+    padding: 10px;
+    border-style:groove;
+    border-color: #df0139;
+    border-radius: 5px;
+}
+
+#listaClientes
+{
+    margin: 40px;
+    padding: 10px;
+    border-style:groove;
+    border-color: #df0139;
+    border-radius: 5px;
+}
