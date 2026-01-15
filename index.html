@@ -1,26 +1,31 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cadastro de Clientes</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container" id="Cadastro">
-    <h1>Gerenciar Clientes</h1>
-    <form id="clienteForm">
-      <input type="text" id="nome" placeholder="Nome" required />
-      <input type="email" id="email" placeholder="E-mail" required />
-      <button type="submit">Cadastrar</button>
-    </form>
-  </div>
+    <div id="area-de-cadastro">
+         <H1>pagina de cadastro</H1>
+         <h3>area de cadastro</h3>
+         <form id="formcliente">
+            <label for="nome">nome</label>
+            <input type="text" id="nome" placeholder="nome">
+            <label for="email">email</label>
+            <input type="text" id="email" placeholder="email">
+            <input type="submit" placeholder=" enviar">
+        </form>
+    </div>
 
-  <div id="listaClientes">
-    <h2>Lista de Clientes</h2>
-    <ul id="listaClientes"></ul>
-  </div>
+    <div id="area-de-visualização">
+    
+        <h3>area de visualização</h3>
+        <ul id="listaClientes"></ul>
 
-  <script src="script.js"></script>
+    </div>
+
+<script type="module" src="app.js"></script>
 </body>
 </html>
